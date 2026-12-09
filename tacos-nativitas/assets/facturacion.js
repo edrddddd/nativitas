@@ -1,0 +1,40 @@
+'use strict';
+(()=>{
+  const F=window.NativitasFiscal,e=F.escape,$=id=>document.getElementById(id);
+  let step=0,branches=[],requestInFlight=false,statusSequence=0;
+  const form=$('invoice-form');form.noValidate=true;
+  $('request-fiscal-fields').innerHTML=F.fields();
+  form.elements.total.max='1000000';
+  form.elements.ticketDate.max=new Intl.DateTimeFormat('en-CA',{timeZone:'America/Mexico_City',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date());
+  const api=async(path,data)=>{let response;try{response=await fetch('/api/public/'+path,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});}catch{throw Error('No se pudo conectar. Intenta nuevamente o pide ayuda en sucursal.');}const value=await response.json();if(!response.ok)throw Error(value.error||'No pudimos completar la operación.');return value;};
+  function message(target,text,error=false){target.textContent=text;target.dataset.kind=error?'error':'success';}
+  function chooseTab(name){document.querySelectorAll('[data-billing-tab]').forEach(button=>{const selected=button.dataset.billingTab===name;button.setAttribute('aria-selected',String(selected));button.tabIndex=selected?0:-1;$(button.getAttribute('aria-controls')).hidden=!selected;});}
+  document.querySelectorAll('[data-billing-tab]').forEach(button=>{button.addEventListener('click',()=>chooseTab(button.dataset.billingTab));button.addEventListener('keydown',event=>{if(['ArrowLeft','ArrowRight','Home','End'].includes(event.key)){event.preventDefault();const next=button.dataset.billingTab==='request'?'status':'request';chooseTab(next);$('tab-'+next).focus();}});});
+  function updateStep(){document.querySelectorAll('.billing-step').forEach((section,index)=>{section.hidden=index!==step;});document.querySelectorAll('.billing-steps li').forEach((li,index)=>{if(index===step)li.setAttribute('aria-current','step');else li.removeAttribute('aria-current');});$('step-back').hidden=step===0;$('step-next').textContent=step===2?'Enviar solicitud':'Continuar →';if(step===2){const data=Object.fromEntries(new FormData(form));$('request-review').innerHTML=Object.entries(F.labels).map(([key,label])=>`<dt>${e(label)}</dt><dd>${e(key==='branchId'?branches.find(b=>b.id===data[key])?.name:data[key]||'No proporcionado')}</dd>`).join('');}}
+  $('step-back').addEventListener('click',()=>{if(step>0){step--;updateStep();}});
+  form.addEventListener('submit',async event=>{
+    event.preventDefault();if(requestInFlight)return;
+    const current=document.querySelector(`.billing-step[data-step="${step}"]`);
+    for(const field of current.querySelectorAll('input,select'))if(!field.reportValidity())return;
+    message($('request-message'),'');if(step<2){step++;updateStep();return;}
+    requestInFlight=true;$('step-next').disabled=true;
+    try{const input=Object.fromEntries(new FormData(form));input.total=Number(input.total).toFixed(2);const result=await api('invoice-requests',input);const receiptAccess=Object.freeze({id:result.id,token:result.token});form.hidden=true;document.querySelector('.billing-steps').hidden=true;
+      $('request-success').hidden=false;$('request-success').innerHTML=`<div class="billing-success-mark" aria-hidden="true">✓</div><h2>Solicitud recibida.</h2><p class="billing-muted">La contadora revisará tu consumo y tus datos. Guarda el folio y el código privado para consultar avances.</p><strong>Folio</strong><code class="billing-token">${e(result.id)}</code><strong>Código privado</strong><code class="billing-token">${e(result.token)}</code><p class="billing-small">Este código se muestra una sola vez. Quien lo tenga podrá consultar tus datos y descargar tu factura.</p><div class="billing-success-actions"><button type="button" class="billing-button" id="save-access">Guardar folio y código</button><button type="button" class="billing-button billing-button-secondary" id="view-request">Ver estado</button></div>`;
+      $('save-access').addEventListener('click',()=>save(new Blob([`Nativitas — acceso privado a tu solicitud\nFolio: ${receiptAccess.id}\nCódigo: ${receiptAccess.token}\nConsulta: ${location.origin}/facturacion.html\nConserva este archivo en privado.`],{type:'text/plain'}),`acceso-${receiptAccess.id}.txt`));
+      $('view-request').addEventListener('click',()=>{chooseTab('status');$('status-form').elements.id.value=receiptAccess.id;$('status-form').elements.token.value=receiptAccess.token;loadStatus(receiptAccess);});
+    }catch(error){message($('request-message'),error.message,true);}finally{requestInFlight=false;$('step-next').disabled=false;}
+  });
+  const save=(blob,name)=>{const url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);};
+  async function download(format,requestAccess,sequence){try{const response=await fetch('/api/public/invoice-file',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({...requestAccess,format})});if(!response.ok)throw Error((await response.json()).error);save(await response.blob(),`${requestAccess.id}.${format}`);}catch(error){if(sequence===statusSequence)message($('status-message'),error.message,true);}}
+  async function loadStatus(savedAccess){
+    const sequence=++statusSequence,fields=$('status-form').elements;
+    // Keep each rendered result and its actions tied to the same private access.
+    const requestAccess=Object.freeze(savedAccess?{id:savedAccess.id,token:savedAccess.token}:{id:fields.id.value.trim(),token:fields.token.value.trim()});
+    message($('status-message'),'Consultando…');$('status-result').innerHTML='';
+    try{const {request:r}=await api('invoice-status',requestAccess);if(sequence!==statusSequence)return;message($('status-message'),'');$('status-result').innerHTML=`<div class="billing-result"><span class="billing-badge" data-status="${e(r.status)}">${e(F.status[r.status]||r.status)}</span><h2>${e(r.legalName)}</h2><p class="billing-muted">Ticket ${e(r.ticketNumber)} · ${e(r.ticketDate)} · $${e(r.total)} MXN</p>${r.providerMode==='test'?'<p class="billing-note">Comprobante de prueba. Sin validez fiscal.</p>':''}<p class="billing-note">${e(r.publicNote||'Tu solicitud está en revisión.')}</p>${r.uuid?`<p class="billing-small">UUID: ${e(r.uuid)}</p>`:''}${r.downloadAvailable?'<div class="billing-actions"><button type="button" class="billing-button" data-download="xml">Descargar XML</button><button type="button" class="billing-button billing-button-secondary" data-download="pdf">Descargar PDF</button></div>':''}${r.status==='correction_requested'?`<form id="correction-form" class="billing-correction"><h2>Corrige tus datos</h2>${F.fields(r)}<button class="billing-button" type="submit">Enviar corrección</button><p class="billing-message" id="correction-message" role="status"></p></form>`:''}</div>`;
+      $('status-result').querySelectorAll('[data-download]').forEach(button=>button.addEventListener('click',()=>download(button.dataset.download,requestAccess,sequence)));
+      const correction=$('correction-form');if(correction)correction.addEventListener('submit',async event=>{event.preventDefault();const button=correction.querySelector('button');button.disabled=true;try{await api('invoice-correction',{...Object.fromEntries(new FormData(correction)),...requestAccess});if(sequence===statusSequence)await loadStatus(requestAccess);}catch(error){if(sequence===statusSequence){message($('correction-message'),error.message,true);button.disabled=false;}}});
+    }catch(error){if(sequence===statusSequence)message($('status-message'),error.message,true);}}
+  $('status-form').addEventListener('submit',event=>{event.preventDefault();loadStatus();});
+  window.Nativitas.contentReady.then(c=>{branches=c.branches;form.elements.branchId.innerHTML='<option value="">Selecciona tu sucursal</option>'+branches.map(b=>`<option value="${e(b.id)}">${e(b.name)}</option>`).join('');}).catch(()=>message($('request-message'),'No pudimos cargar las sucursales. Recarga la página o contacta al equipo.',true));
+})();

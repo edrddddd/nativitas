@@ -1,0 +1,12 @@
+node_modules/
+.env
+.env.*
+!.env.example
+var/
+backups/
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+*.log
+test-results/
+docs/respaldo-inicial/

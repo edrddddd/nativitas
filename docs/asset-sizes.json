@@ -1,0 +1,110 @@
+[
+  {
+    "source": "media/2.png",
+    "output": "hero-wide.webp",
+    "originalBytes": 2741834,
+    "optimizedBytes": 229254
+  },
+  {
+    "source": "media/2.png",
+    "output": "hero.webp",
+    "originalBytes": 2741834,
+    "optimizedBytes": 210872
+  },
+  {
+    "source": "media/2.png",
+    "output": "hero-small.webp",
+    "originalBytes": 2741834,
+    "optimizedBytes": 100746
+  },
+  {
+    "source": "media/23.png",
+    "output": "pastor.webp",
+    "originalBytes": 2171101,
+    "optimizedBytes": 46622
+  },
+  {
+    "source": "media/IMG_3413.jpg",
+    "output": "alambre.webp",
+    "originalBytes": 2152521,
+    "optimizedBytes": 35126
+  },
+  {
+    "source": "media/flan.jpg",
+    "output": "flan.webp",
+    "originalBytes": 1866180,
+    "optimizedBytes": 14724
+  },
+  {
+    "source": "media/trompo.jpg",
+    "output": "restaurant.webp",
+    "originalBytes": 2484007,
+    "optimizedBytes": 50384
+  },
+  {
+    "source": "media/trompo.jpg",
+    "output": "banquetes.webp",
+    "originalBytes": 2484007,
+    "optimizedBytes": 48206
+  },
+  {
+    "source": "media/caldos.jpg",
+    "output": "caldos.webp",
+    "originalBytes": 504815,
+    "optimizedBytes": 13720
+  },
+  {
+    "source": "media/cebollitas.jpg",
+    "output": "cebollitas.webp",
+    "originalBytes": 5266612,
+    "optimizedBytes": 27214
+  },
+  {
+    "source": "media/IMG_3518.jpg",
+    "output": "quesadilla.webp",
+    "originalBytes": 2290369,
+    "optimizedBytes": 31580
+  },
+  {
+    "source": "media/IMG_3482.jpg",
+    "output": "especialidad.webp",
+    "originalBytes": 2343479,
+    "optimizedBytes": 44878
+  },
+  {
+    "source": "media/IMG_3464.jpg",
+    "output": "guacamole.webp",
+    "originalBytes": 1472648,
+    "optimizedBytes": 19068
+  },
+  {
+    "source": "mascota.svg",
+    "output": "mascota.webp",
+    "originalBytes": 326725,
+    "optimizedBytes": 8096
+  },
+  {
+    "source": "menu/1.png",
+    "output": "menu-1.webp",
+    "originalBytes": 21299044,
+    "optimizedBytes": 326754
+  },
+  {
+    "source": "menu/2.png",
+    "output": "menu-2.webp",
+    "originalBytes": 24311089,
+    "optimizedBytes": 446484
+  },
+  {
+    "source": "menu/3.png",
+    "output": "menu-3.webp",
+    "originalBytes": 23820869,
+    "optimizedBytes": 387316
+  },
+  {
+    "source": "menu/4.png",
+    "output": "menu-4.webp",
+    "originalBytes": 24006855,
+    "optimizedBytes": 332968
+  }
+]

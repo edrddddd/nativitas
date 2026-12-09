@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Solicita la factura de tu consumo en Tacos Nativitas y consulta su estado con tu folio privado.">
+  <title>Facturación · Tacos Nativitas</title>
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/assets/site.css">
+  <link rel="stylesheet" href="/assets/facturacion.css">
+  <link rel="stylesheet" href="/assets/identity.css">
+  <script src="/assets/site.js" defer></script>
+  <script src="/assets/fiscal.js" defer></script>
+  <script src="/assets/facturacion.js" defer></script>
+</head>
+<body class="billing-page">
+  <a class="billing-skip" href="#main">Ir al contenido</a>
+  <header class="site-header" data-site-header><a class="brand" href="/index.html" aria-label="Tacos Nativitas, inicio"><img src="/assets/optimized/mascota.webp" width="58" height="58" alt=""><span>NATIVITAS<small>TAQUITOS · TOLUCA</small></span></a><button type="button" class="menu-toggle" aria-label="Abrir navegación" aria-controls="site-nav" aria-expanded="false">☰</button><nav id="site-nav" aria-label="Principal"><a href="/index.html">Inicio</a><a href="/menu.html">Nuestras cartas</a><a href="/sucursales.html">Sucursales</a><a href="/servicios.html">Banquetes</a><a href="/contacto.html">Contacto</a><a class="nav-invoice" href="/facturacion.html" aria-current="page">Facturación ↗</a></nav></header>
+  <main id="main" class="billing-main">
+    <div class="billing-intro"><p class="billing-eyebrow">Después de un buen taco</p><h1>Tu factura,<br><em>sin complicaciones.</em></h1><p>Ten tu ticket a la mano. Revisaremos tu consumo y tus datos antes de emitirla.</p></div>
+    <div class="billing-layout">
+      <section class="billing-card" aria-label="Facturación">
+        <div class="billing-tabs" role="tablist" aria-label="Operación de facturación">
+          <button type="button" role="tab" id="tab-request" aria-controls="request-panel" aria-selected="true" data-billing-tab="request">Solicitar factura</button>
+          <button type="button" role="tab" id="tab-status" aria-controls="status-panel" aria-selected="false" tabindex="-1" data-billing-tab="status">Consultar solicitud</button>
+        </div>
+        <section id="request-panel" role="tabpanel" aria-labelledby="tab-request">
+          <ol class="billing-steps" aria-label="Pasos de tu solicitud"><li aria-current="step"><span>1</span> Tu consumo</li><li><span>2</span> Datos fiscales</li><li><span>3</span> Revisión</li></ol>
+          <form id="invoice-form">
+            <section class="billing-step" data-step="0">
+              <h2>Empecemos por tu ticket</h2><p class="billing-muted">Captura los datos tal como aparecen en tu comprobante.</p>
+              <div class="billing-fields">
+                <label class="billing-wide">Sucursal<select name="branchId" required><option value="">Cargando sucursales…</option></select></label>
+                <label class="billing-wide">Número de ticket<input name="ticketNumber" required maxlength="80" autocomplete="off" placeholder="Folio que aparece en tu ticket"></label>
+                <label>Fecha de consumo<input name="ticketDate" type="date" required></label>
+                <label>Total del ticket (MXN)<input name="total" type="number" step="0.01" min="0.01" max="99999999.99" required inputmode="decimal" placeholder="0.00"></label>
+              </div>
+            </section>
+            <section class="billing-step" data-step="1" hidden>
+              <h2>¿A nombre de quién?</h2><p class="billing-muted">Usa los datos registrados ante el SAT. No necesitas adjuntar tu constancia fiscal.</p>
+              <div id="request-fiscal-fields"></div>
+            </section>
+            <section class="billing-step" data-step="2" hidden>
+              <h2>Un último vistazo</h2><p class="billing-muted">Revisa cada dato antes de enviar. Tu solicitud pasará a validación de nuestro equipo contable.</p>
+              <dl id="request-review" class="billing-review"></dl>
+              <p class="billing-small">Usaremos esta información para atender tu solicitud y generar el comprobante fiscal. Consulta nuestro <a href="/privacidad.html">aviso de privacidad</a>.</p>
+            </section>
+            <p id="request-message" class="billing-message" role="status" aria-live="polite"></p>
+            <div class="billing-actions"><button type="button" id="step-back" class="billing-button billing-button-secondary" hidden>Anterior</button><button type="submit" id="step-next" class="billing-button">Continuar <span aria-hidden="true">→</span></button></div>
+          </form>
+          <div id="request-success" hidden></div>
+        </section>
+        <section id="status-panel" role="tabpanel" aria-labelledby="tab-status" hidden>
+          <div class="billing-status-intro"><h2>¿Cómo va tu factura?</h2><p class="billing-muted">Ingresa el folio y el código privado que recibiste al enviar tu solicitud.</p></div>
+          <form id="status-form"><div class="billing-fields"><label class="billing-wide">Folio de solicitud<input name="id" required maxlength="100" autocomplete="off"></label><label class="billing-wide">Código privado<input name="token" type="password" required maxlength="250" autocomplete="off"><span class="billing-small">Este código protege tus datos. No lo compartas.</span></label></div><button type="submit" class="billing-button">Consultar estado</button></form>
+          <p id="status-message" class="billing-message" role="status" aria-live="polite"></p>
+          <div id="status-result" aria-live="polite"></div>
+        </section>
+      </section>
+      <aside class="billing-aside"><div class="billing-help"><span class="billing-help-symbol" aria-hidden="true">✳</span><h2>Estamos para ayudarte.</h2><p>También puedes pedir ayuda en sucursal. El autoservicio es una opción; nuestro equipo puede atender tu solicitud.</p><a href="/contacto.html" class="billing-help-link">Hablar con Nativitas <span aria-hidden="true">↗</span></a></div><div class="billing-explainer"><h3>¿Qué sucede después?</h3><ol><li>Verificamos tu ticket y tus datos fiscales.</li><li>La contadora revisa y aprueba la solicitud.</li><li>Cuando esté emitida, podrás descargar el XML y el PDF aquí.</li></ol><p>Si necesitamos una corrección, la verás al consultar tu folio. El correo es opcional.</p></div></aside>
+    </div>
+  </main>
+  <footer data-site-footer><div class="billing-fallback">Tacos Nativitas · <a href="/contacto.html">Contacto</a> · <a href="/privacidad.html">Privacidad</a></div></footer>
+</body>
+</html>

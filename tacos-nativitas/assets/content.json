@@ -1,0 +1,1214 @@
+{
+  "site": {
+    "name": "Tacos Nativitas",
+    "tagline": "Taquitos, sobremesa y buena compañía.",
+    "email": "tacosnativitas@hotmail.com",
+    "facebook": "https://facebook.com/Taquitos-Nativitas-Carranza-103153454668837/",
+    "privacyText": "Usamos los datos que compartes para atender tus mensajes, preparar cotizaciones y gestionar solicitudes de facturación. El personal autorizado accede a los datos necesarios para cada solicitud. Los datos fiscales se comparten con el proveedor de facturación cuando se emite el comprobante. Para consultar o solicitar cambios en tus datos, escríbenos a tacosnativitas@hotmail.com."
+  },
+  "branches": [
+    {
+      "id": "torres",
+      "name": "Torres Chicas",
+      "address": "Av. Torres Chicas 509, Miguel Hidalgo, 50100 Toluca de Lerdo, Méx.",
+      "phone": "7293209571",
+      "phoneConfirmed": true,
+      "hours": "Todos los días · 1 p.m. a 12 a.m.",
+      "mapsUrl": "https://maps.app.goo.gl/RTB3eeGHLWB7NbaJ8"
+    },
+    {
+      "id": "carranza",
+      "name": "Carranza",
+      "address": "Av. Venustiano Carranza No. 305, Col. Cuauhtémoc, Toluca, Estado de México, C.P. 50130",
+      "phone": "7226960206",
+      "phoneConfirmed": true,
+      "hours": "Todos los días · Consulta el horario por teléfono.",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Av.+Venustiano+Carranza+305+Col.+Cuauht%C3%A9moc+Toluca"
+    }
+  ],
+  "categories": [
+    {
+      "id": "caldos",
+      "name": "Calditos y consomés",
+      "description": "¡Un buen caldito para el corazón!"
+    },
+    {
+      "id": "bebidas",
+      "name": "Bebidas",
+      "description": "Sabores: limón, piña, sandía, melón, guayaba Coca Cola, Fanta, Sidral, Sprite, Fresca, Mineral Coca Cola, Delaware, Fanta"
+    },
+    {
+      "id": "cervezas",
+      "name": "Cervezas",
+      "description": "¡Una no es ninguna!"
+    },
+    {
+      "id": "especialidades",
+      "name": "Especialidades Nativitas",
+      "description": "Todas las especialidades se sirven con ensalada, aguacate, papas y frijolitos. Cada ingrediente adicional tiene costo extra."
+    },
+    {
+      "id": "ordenes",
+      "name": "Órdenes",
+      "description": "*Excepto filete y arrachera. Carne de primera calidad, no congelada. Las órdenes van acompañadas de tortillitas hechas a mano. Complementa tu orden con nopalito, cebollitas y guacamole."
+    },
+    {
+      "id": "alambres",
+      "name": "Alambres",
+      "description": "Los alambres van con cebolla, pimiento morrón y queso."
+    },
+    {
+      "id": "pastor",
+      "name": "Al pastor",
+      "description": "Acompáñalos con nuestras salsitas y limoncito."
+    },
+    {
+      "id": "quesos",
+      "name": "Quesos",
+      "description": ""
+    },
+    {
+      "id": "suizos",
+      "name": "Suizos",
+      "description": ""
+    },
+    {
+      "id": "quesadillas",
+      "name": "Quesadillas",
+      "description": ""
+    },
+    {
+      "id": "complementos",
+      "name": "Complementos",
+      "description": "¡Dale más sabor a tus platillos!"
+    },
+    {
+      "id": "postres",
+      "name": "Postres",
+      "description": "¡Y para rematar, un delicioso postre de la casa!"
+    }
+  ],
+  "products": [
+    {
+      "id": "caldos-1",
+      "categoryId": "caldos",
+      "name": "Caldito tlalpeño",
+      "description": "",
+      "price": "95.00",
+      "variants": [
+        {
+          "name": "1/2 orden",
+          "price": "95.00"
+        },
+        {
+          "name": "Orden",
+          "price": "115.00"
+        }
+      ],
+      "available": true,
+      "image": "/assets/optimized/caldos.webp"
+    },
+    {
+      "id": "caldos-2",
+      "categoryId": "caldos",
+      "name": "Caldito con 1/2 pechuga",
+      "description": "",
+      "price": "115.00",
+      "variants": [
+        {
+          "name": "Orden",
+          "price": "115.00"
+        }
+      ],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "caldos-3",
+      "categoryId": "caldos",
+      "name": "Caldito con pierna o muslo",
+      "description": "",
+      "price": "115.00",
+      "variants": [
+        {
+          "name": "Orden",
+          "price": "115.00"
+        }
+      ],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "caldos-4",
+      "categoryId": "caldos",
+      "name": "Consomé arroz, garbanzo y pollo",
+      "description": "",
+      "price": "80.00",
+      "variants": [
+        {
+          "name": "1/2 orden",
+          "price": "80.00"
+        },
+        {
+          "name": "Orden",
+          "price": "95.00"
+        }
+      ],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "caldos-5",
+      "categoryId": "caldos",
+      "name": "Consomé arroz, garbanzo y menudo",
+      "description": "",
+      "price": "95.00",
+      "variants": [
+        {
+          "name": "1/2 orden",
+          "price": "95.00"
+        },
+        {
+          "name": "Orden",
+          "price": "115.00"
+        }
+      ],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "caldos-6",
+      "categoryId": "caldos",
+      "name": "Frijolitos charros",
+      "description": "",
+      "price": "40.00",
+      "variants": [
+        {
+          "name": "1/2 orden",
+          "price": "40.00"
+        },
+        {
+          "name": "Orden",
+          "price": "60.00"
+        }
+      ],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "bebidas-1",
+      "categoryId": "bebidas",
+      "name": "Agüita de fruta grande (2 L)",
+      "description": "",
+      "price": "80.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "bebidas-2",
+      "categoryId": "bebidas",
+      "name": "Agüita de fruta chica (1 L)",
+      "description": "",
+      "price": "50.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "bebidas-3",
+      "categoryId": "bebidas",
+      "name": "Refresco de vidrio",
+      "description": "",
+      "price": "32.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "bebidas-4",
+      "categoryId": "bebidas",
+      "name": "Refresco de lata",
+      "description": "",
+      "price": "35.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "bebidas-5",
+      "categoryId": "bebidas",
+      "name": "Boing (mango, guayaba)",
+      "description": "",
+      "price": "33.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "bebidas-6",
+      "categoryId": "bebidas",
+      "name": "Cafecito de olla",
+      "description": "",
+      "price": "20.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "cervezas-1",
+      "categoryId": "cervezas",
+      "name": "Clamatada",
+      "description": "",
+      "price": "60.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "cervezas-2",
+      "categoryId": "cervezas",
+      "name": "Cubana",
+      "description": "",
+      "price": "58.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "cervezas-3",
+      "categoryId": "cervezas",
+      "name": "Escarchada",
+      "description": "",
+      "price": "55.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "cervezas-4",
+      "categoryId": "cervezas",
+      "name": "Negra Modelo",
+      "description": "",
+      "price": "50.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "cervezas-5",
+      "categoryId": "cervezas",
+      "name": "Modelo Especial",
+      "description": "",
+      "price": "50.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "cervezas-6",
+      "categoryId": "cervezas",
+      "name": "Victoria",
+      "description": "",
+      "price": "50.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "cervezas-7",
+      "categoryId": "cervezas",
+      "name": "Corona",
+      "description": "",
+      "price": "50.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "especialidades-1",
+      "categoryId": "especialidades",
+      "name": "Especial arrachera",
+      "description": "",
+      "price": "250.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "especialidades-2",
+      "categoryId": "especialidades",
+      "name": "Especial filete",
+      "description": "",
+      "price": "200.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "especialidades-3",
+      "categoryId": "especialidades",
+      "name": "Especial T-Bone",
+      "description": "",
+      "price": "200.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "especialidades-4",
+      "categoryId": "especialidades",
+      "name": "Especial costilla",
+      "description": "",
+      "price": "165.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "especialidades-5",
+      "categoryId": "especialidades",
+      "name": "Especial pechuga de pollo",
+      "description": "",
+      "price": "160.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "especialidades-6",
+      "categoryId": "especialidades",
+      "name": "Especial bistec",
+      "description": "",
+      "price": "155.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "especialidades-7",
+      "categoryId": "especialidades",
+      "name": "Especial chuleta",
+      "description": "",
+      "price": "150.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "especialidades-8",
+      "categoryId": "especialidades",
+      "name": "Especial adobada",
+      "description": "",
+      "price": "150.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "ordenes-1",
+      "categoryId": "ordenes",
+      "name": "Arrachera",
+      "description": "",
+      "price": "215.00",
+      "variants": [
+        {
+          "name": "Sencilla",
+          "price": "215.00"
+        },
+        {
+          "name": "Con queso",
+          "price": "245.00"
+        },
+        {
+          "name": "Kilo senc.",
+          "price": "780.00"
+        },
+        {
+          "name": "Kilo c/queso",
+          "price": "860.00"
+        }
+      ],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "ordenes-2",
+      "categoryId": "ordenes",
+      "name": "Filete",
+      "description": "",
+      "price": "180.00",
+      "variants": [
+        {
+          "name": "Sencilla",
+          "price": "180.00"
+        },
+        {
+          "name": "Con queso",
+          "price": "210.00"
+        },
+        {
+          "name": "Kilo senc.",
+          "price": "770.00"
+        },
+        {
+          "name": "Kilo c/queso",
+          "price": "860.00"
+        }
+      ],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "ordenes-3",
+      "categoryId": "ordenes",
+      "name": "Cecina",
+      "description": "",
+      "price": "140.00",
+      "variants": [
+        {
+          "name": "Sencilla",
+          "price": "140.00"
+        },
+        {
+          "name": "Con queso",
+          "price": "170.00"
+        },
+        {
+          "name": "Kilo senc.",
+          "price": "500.00"
+        },
+        {
+          "name": "Kilo c/queso",
+          "price": "550.00"
+        }
+      ],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "ordenes-4",
+      "categoryId": "ordenes",
+      "name": "Combinada*",
+      "description": "",
+      "price": "140.00",
+      "variants": [
+        {
+          "name": "Sencilla",
+          "price": "140.00"
+        },
+        {
+          "name": "Con queso",
+          "price": "170.00"
+        },
+        {
+          "name": "Kilo senc.",
+          "price": "500.00"
+        },
+        {
+          "name": "Kilo c/queso",
+          "price": "550.00"
+        }
+      ],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "ordenes-5",
+      "categoryId": "ordenes",
+      "name": "Costilla",
+      "description": "",
+      "price": "120.00",
+      "variants": [
+        {
+          "name": "Sencilla",
+          "price": "120.00"
+        },
+        {
+          "name": "Con queso",
+          "price": "150.00"
+        },
+        {
+          "name": "Kilo senc.",
+          "price": "460.00"
+        },
+        {
+          "name": "Kilo c/queso",
+          "price": "520.00"
+        }
+      ],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "ordenes-6",
+      "categoryId": "ordenes",
+      "name": "Bistec",
+      "description": "",
+      "price": "120.00",
+      "variants": [
+        {
+          "name": "Sencilla",
+          "price": "120.00"
+        },
+        {
+          "name": "Con queso",
+          "price": "150.00"
+        },
+        {
+          "name": "Kilo senc.",
+          "price": "460.00"
+        },
+        {
+          "name": "Kilo c/queso",
+          "price": "520.00"
+        }
+      ],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "ordenes-7",
+      "categoryId": "ordenes",
+      "name": "Pollo",
+      "description": "",
+      "price": "120.00",
+      "variants": [
+        {
+          "name": "Sencilla",
+          "price": "120.00"
+        },
+        {
+          "name": "Con queso",
+          "price": "150.00"
+        },
+        {
+          "name": "Kilo senc.",
+          "price": "450.00"
+        },
+        {
+          "name": "Kilo c/queso",
+          "price": "520.00"
+        }
+      ],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "ordenes-8",
+      "categoryId": "ordenes",
+      "name": "Adobada",
+      "description": "",
+      "price": "120.00",
+      "variants": [
+        {
+          "name": "Sencilla",
+          "price": "120.00"
+        },
+        {
+          "name": "Con queso",
+          "price": "150.00"
+        },
+        {
+          "name": "Kilo senc.",
+          "price": "450.00"
+        },
+        {
+          "name": "Kilo c/queso",
+          "price": "520.00"
+        }
+      ],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "ordenes-9",
+      "categoryId": "ordenes",
+      "name": "Chuleta de cerdo",
+      "description": "",
+      "price": "120.00",
+      "variants": [
+        {
+          "name": "Sencilla",
+          "price": "120.00"
+        },
+        {
+          "name": "Con queso",
+          "price": "150.00"
+        },
+        {
+          "name": "Kilo senc.",
+          "price": "450.00"
+        },
+        {
+          "name": "Kilo c/queso",
+          "price": "520.00"
+        }
+      ],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "ordenes-10",
+      "categoryId": "ordenes",
+      "name": "Chorizo",
+      "description": "",
+      "price": "120.00",
+      "variants": [
+        {
+          "name": "Sencilla",
+          "price": "120.00"
+        },
+        {
+          "name": "Con queso",
+          "price": "150.00"
+        },
+        {
+          "name": "Kilo senc.",
+          "price": "450.00"
+        },
+        {
+          "name": "Kilo c/queso",
+          "price": "520.00"
+        }
+      ],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "ordenes-11",
+      "categoryId": "ordenes",
+      "name": "Chuleta ahumada",
+      "description": "",
+      "price": "115.00",
+      "variants": [
+        {
+          "name": "Sencilla",
+          "price": "115.00"
+        },
+        {
+          "name": "Con queso",
+          "price": "145.00"
+        },
+        {
+          "name": "Kilo senc.",
+          "price": "450.00"
+        },
+        {
+          "name": "Kilo c/queso",
+          "price": "520.00"
+        }
+      ],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "alambres-1",
+      "categoryId": "alambres",
+      "name": "Arrachera",
+      "description": "",
+      "price": "260.00",
+      "variants": [
+        {
+          "name": "Orden",
+          "price": "260.00"
+        },
+        {
+          "name": "Por kilo",
+          "price": "860.00"
+        }
+      ],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "alambres-2",
+      "categoryId": "alambres",
+      "name": "Bistec",
+      "description": "",
+      "price": "170.00",
+      "variants": [
+        {
+          "name": "Orden",
+          "price": "170.00"
+        },
+        {
+          "name": "Por kilo",
+          "price": "520.00"
+        }
+      ],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "alambres-3",
+      "categoryId": "alambres",
+      "name": "Costilla",
+      "description": "",
+      "price": "170.00",
+      "variants": [
+        {
+          "name": "Orden",
+          "price": "170.00"
+        },
+        {
+          "name": "Por kilo",
+          "price": "520.00"
+        }
+      ],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "alambres-4",
+      "categoryId": "alambres",
+      "name": "Pollo",
+      "description": "",
+      "price": "160.00",
+      "variants": [
+        {
+          "name": "Orden",
+          "price": "160.00"
+        },
+        {
+          "name": "Por kilo",
+          "price": "510.00"
+        }
+      ],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "alambres-5",
+      "categoryId": "alambres",
+      "name": "Chuleta",
+      "description": "",
+      "price": "160.00",
+      "variants": [
+        {
+          "name": "Orden",
+          "price": "160.00"
+        },
+        {
+          "name": "Por kilo",
+          "price": "500.00"
+        }
+      ],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "alambres-6",
+      "categoryId": "alambres",
+      "name": "Pastor",
+      "description": "",
+      "price": "160.00",
+      "variants": [
+        {
+          "name": "Orden",
+          "price": "160.00"
+        },
+        {
+          "name": "Por kilo",
+          "price": "500.00"
+        }
+      ],
+      "available": true,
+      "image": "/assets/optimized/alambre.webp"
+    },
+    {
+      "id": "alambres-7",
+      "categoryId": "alambres",
+      "name": "Sin queso",
+      "description": "",
+      "price": "150.00",
+      "variants": [
+        {
+          "name": "Orden",
+          "price": "150.00"
+        },
+        {
+          "name": "Por kilo",
+          "price": "450.00"
+        }
+      ],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "pastor-1",
+      "categoryId": "pastor",
+      "name": "1 kilo de pastor",
+      "description": "",
+      "price": "380.00",
+      "variants": [
+        {
+          "name": "Sin queso",
+          "price": "380.00"
+        },
+        {
+          "name": "Con queso",
+          "price": "500.00"
+        }
+      ],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "pastor-2",
+      "categoryId": "pastor",
+      "name": "3/4 de pastor",
+      "description": "",
+      "price": "285.00",
+      "variants": [
+        {
+          "name": "Sin queso",
+          "price": "285.00"
+        },
+        {
+          "name": "Con queso",
+          "price": "375.00"
+        }
+      ],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "pastor-3",
+      "categoryId": "pastor",
+      "name": "1/2 de pastor",
+      "description": "",
+      "price": "190.00",
+      "variants": [
+        {
+          "name": "Sin queso",
+          "price": "190.00"
+        },
+        {
+          "name": "Con queso",
+          "price": "250.00"
+        }
+      ],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "pastor-4",
+      "categoryId": "pastor",
+      "name": "1/4 de pastor",
+      "description": "",
+      "price": "100.00",
+      "variants": [
+        {
+          "name": "Sin queso",
+          "price": "100.00"
+        },
+        {
+          "name": "Con queso",
+          "price": "135.00"
+        }
+      ],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "pastor-5",
+      "categoryId": "pastor",
+      "name": "Orden de 5 tacos",
+      "description": "",
+      "price": "125.00",
+      "variants": [
+        {
+          "name": "Sin queso",
+          "price": "125.00"
+        },
+        {
+          "name": "Con queso",
+          "price": "140.00"
+        }
+      ],
+      "available": true,
+      "image": "/assets/optimized/pastor.webp"
+    },
+    {
+      "id": "pastor-6",
+      "categoryId": "pastor",
+      "name": "Taquito",
+      "description": "",
+      "price": "25.00",
+      "variants": [
+        {
+          "name": "Sin queso",
+          "price": "25.00"
+        },
+        {
+          "name": "Con queso",
+          "price": "30.00"
+        }
+      ],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "quesos-1",
+      "categoryId": "quesos",
+      "name": "Mexicano con arrachera y salsa",
+      "description": "",
+      "price": "250.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "quesos-2",
+      "categoryId": "quesos",
+      "name": "Mexicano bistec o costilla y salsa",
+      "description": "",
+      "price": "170.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "quesos-3",
+      "categoryId": "quesos",
+      "name": "Mexicano con chuleta y salsa",
+      "description": "",
+      "price": "160.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "quesos-4",
+      "categoryId": "quesos",
+      "name": "Toluqueño con chorizo y salsa",
+      "description": "",
+      "price": "160.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "quesos-5",
+      "categoryId": "quesos",
+      "name": "Sencillo con queso manchego",
+      "description": "",
+      "price": "100.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "suizos-1",
+      "categoryId": "suizos",
+      "name": "De filete o arrachera",
+      "description": "",
+      "price": "250.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "suizos-2",
+      "categoryId": "suizos",
+      "name": "De pechuga, chorizo, bistec o costilla",
+      "description": "",
+      "price": "165.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "suizos-3",
+      "categoryId": "suizos",
+      "name": "De chuleta o pastor",
+      "description": "",
+      "price": "155.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "quesadillas-1",
+      "categoryId": "quesadillas",
+      "name": "Gringa de filete o arrachera",
+      "description": "",
+      "price": "170.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "quesadillas-2",
+      "categoryId": "quesadillas",
+      "name": "Gringa de pollo, bistec o costilla",
+      "description": "",
+      "price": "120.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "quesadillas-3",
+      "categoryId": "quesadillas",
+      "name": "Gringa al pastor",
+      "description": "",
+      "price": "105.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "quesadillas-4",
+      "categoryId": "quesadillas",
+      "name": "Sincronizada",
+      "description": "",
+      "price": "60.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "quesadillas-5",
+      "categoryId": "quesadillas",
+      "name": "De maíz o harina",
+      "description": "",
+      "price": "50.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "complementos-1",
+      "categoryId": "complementos",
+      "name": "Orden de guacamole",
+      "description": "",
+      "price": "85.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "complementos-2",
+      "categoryId": "complementos",
+      "name": "Papas a la francesa",
+      "description": "",
+      "price": "80.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "complementos-3",
+      "categoryId": "complementos",
+      "name": "Cazuelita",
+      "description": "",
+      "price": "75.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "complementos-4",
+      "categoryId": "complementos",
+      "name": "Orden de aguacate",
+      "description": "",
+      "price": "60.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "complementos-5",
+      "categoryId": "complementos",
+      "name": "Orden de cebollitas",
+      "description": "",
+      "price": "50.00",
+      "variants": [],
+      "available": true,
+      "image": "/assets/optimized/cebollitas.webp"
+    },
+    {
+      "id": "complementos-6",
+      "categoryId": "complementos",
+      "name": "Orden de nopalitos",
+      "description": "",
+      "price": "50.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "complementos-7",
+      "categoryId": "complementos",
+      "name": "Orden de arroz",
+      "description": "",
+      "price": "50.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "complementos-8",
+      "categoryId": "complementos",
+      "name": "Orden de piña",
+      "description": "",
+      "price": "35.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "complementos-9",
+      "categoryId": "complementos",
+      "name": "Tortillas de harina",
+      "description": "",
+      "price": "20.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "complementos-10",
+      "categoryId": "complementos",
+      "name": "Orden de chilitos",
+      "description": "",
+      "price": "20.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "postres-1",
+      "categoryId": "postres",
+      "name": "Flan napolitano",
+      "description": "",
+      "price": "55.00",
+      "variants": [],
+      "available": true,
+      "image": "/assets/optimized/flan.webp"
+    },
+    {
+      "id": "postres-2",
+      "categoryId": "postres",
+      "name": "Duraznos en almíbar",
+      "description": "",
+      "price": "50.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    },
+    {
+      "id": "postres-3",
+      "categoryId": "postres",
+      "name": "Chongos zamoranos",
+      "description": "",
+      "price": "50.00",
+      "variants": [],
+      "available": true,
+      "image": ""
+    }
+  ],
+  "announcements": []
+}
